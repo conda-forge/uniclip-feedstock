@@ -1,5 +1,5 @@
 context:
-  version: "2.0.1"
+  version: "2.4.0"
 
 package:
   name: uniclip
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/UniClipboard/UniClipboard/archive/desktop/v${{ version }}-build.1.tar.gz
-  sha256: e1e06bf07fb3150a7a4e3f5d345441ef13bcd4fcc3a8edcd53184f1db1b21798
+  sha256: a8c34b31d6162785555cd2f451af3e048c44e89ff0c4d77c8bcb6dfe99afa59a
 
 build:
   number: 0
